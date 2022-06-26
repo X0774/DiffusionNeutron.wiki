@@ -10,13 +10,13 @@ The codes suggested configs are:
 
 The codes all define two functions (Function and Int) which are supposed to be the initial condition (Function) and the integral for the coefficients a (Int).
 
-The main is divided in 4 section, detailed as:
+### The main is divided in 4 section, detailed as:
 1) Reading config
 2) Computing and printing a
 3) Computing and writing on an output file n
 4) Deleting dynamically allocated pointers
 
-The code output can be plotted by using an external program like Matlab; for Matlab I suggest the code:
+### The code output can be plotted by using an external program like Matlab; for Matlab I suggest the code:
 
 > data = readtable('output.txt');
 
