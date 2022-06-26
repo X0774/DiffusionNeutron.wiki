@@ -18,8 +18,8 @@ The main is divided in 4 section, detailed as:
 
 The code output can be plotted by using an external program like Matlab; for Matlab I suggest the code:
 
-> data=readtable("output.txt");
+> data = readtable('output.txt');
 
-> A=table2array(data);
+> A=table2array(data(:,1:3));
 
 > plot3(A(:,3),A(:,2),A(:,1));
