@@ -13,3 +13,12 @@ Opening Config files
 In the first section we prove that Nesc can be written in various ways always giving the same result
 
 Computing ns and writing them on an external output file
+
+The code output can be plotted by using an external program like Matlab; for Matlab I suggest the code:
+
+> data = readtable('output.txt');
+
+> A=table2array(data(:,1:2));
+
+> plot(A(:,2),A(:,1));
+
