@@ -48,4 +48,4 @@ plot3(A(:,3),A(:,2),A(:,1));
 
 ### Alternative r1 computation:
 
-An alternative way to compute r1 from Neumann BC itself is given in [Alternativer1Computation.cxx](https://github.com/X0774/DiffusionNeutron/blob/main/Alternativer1Computation.cxx) (the original paper manually simplified the computations as we did before).
+An alternative way to compute r1 from Neumann Boundary Conditions is given in [Alternativer1Computation.cxx](https://github.com/X0774/DiffusionNeutron/blob/main/Alternativer1Computation.cxx) (the original paper manually simplified the computations as we did before).
